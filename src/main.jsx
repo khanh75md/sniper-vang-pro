@@ -66,7 +66,10 @@ PHIÊN | ĐIỂM (X/100) | QUYẾT ĐỊNH (CHỜ BUY LIMIT / CHỜ SELL LIMIT /
 
     try {
       const base64Data = image.split(',')[1];
-      const endpoint = 'https://googleapis.com' + apiKey;
+      const host = 'https://googleapis.com';
+      const path = '/v1beta/models/gemini-2.5-flash:generateContent?key=';
+      const endpoint = host + path + apiKey;
+
       const res = await fetch(endpoint, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
