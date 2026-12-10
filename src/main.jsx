@@ -2,11 +2,25 @@ import React, { useState } from 'react';
 import ReactDOM from 'react-dom/client';
 
 function App() {
-  const = useState(null);
-  const [loading, setLoading] = useState(false);
-  const [error, setError] = useState('');
-  const [result, setResult] = useState(null);
-  const [copied, setCopied] = useState('');
+  const imageState = useState(null);
+  const image = imageState[0];
+  const setImage = imageState[1];
+
+  const loadingState = useState(false);
+  const loading = loadingState[0];
+  const setLoading = loadingState[1];
+
+  const errorState = useState('');
+  const error = errorState[0];
+  const setError = errorState[1];
+
+  const resultState = useState(null);
+  const result = resultState[0];
+  const setResult = resultState[1];
+
+  const copiedState = useState('');
+  const copied = copiedState[0];
+  const setCopied = copiedState[1];
 
   const handleImage = (e) => {
     const file = e.target.files?.[0];
