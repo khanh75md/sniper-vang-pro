@@ -66,8 +66,8 @@ PHIÊN | ĐIỂM (X/100) | QUYẾT ĐỊNH (CHỜ BUY LIMIT / CHỜ SELL LIMIT /
 
     try {
       const base64Data = image.split(',')[1];
-      const url = 'https://googleapis.com' + apiKey;
-      const res = await fetch(url, {
+      const endpoint = 'https://googleapis.com' + apiKey;
+      const res = await fetch(endpoint, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
