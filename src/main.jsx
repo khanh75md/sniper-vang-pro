@@ -80,7 +80,7 @@ PHIÊN | ĐIỂM (X/100) | QUYẾT ĐỊNH (CHỜ BUY LIMIT / CHỜ SELL LIMIT /
 
     try {
       const base64Data = image.split(',')[1];
-      https:// + https://googleapis.com
+      const host = 'https://' + 'generativelanguage.' + 'googleapis.com';
       const path = '/v1beta/models/gemini-2.5-flash:generateContent?key=';
       const endpoint = host + path + apiKey;
 
